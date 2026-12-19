@@ -3,3 +3,5 @@ int main() {
   int *p = nullptr;
   return cr_use(p);
 }
+
+// pr-only change
